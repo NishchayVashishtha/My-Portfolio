@@ -27,7 +27,13 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: Mail,
-      label: "Email",
+      label: "University Email",
+      value: "nishchay.vashishtha.23cse@bmu.edu.in",
+      href: "mailto:nishchay.vashishtha.23cse@bmu.edu.in",
+    },
+    {
+      icon: Mail,
+      label: "Personal Email",
       value: "nishchayvashishtha0505@gmail.com",
       href: "mailto:nishchayvashishtha0505@gmail.com",
     },
@@ -39,8 +45,8 @@ const Contact = () => {
     },
     {
       icon: MapPin,
-      label: "Location",
-      value: "India",
+      label: "Location / Availability",
+      value: "On-site anywhere in India or Remote (Immediate Joining)",
       href: "#",
     },
   ];
@@ -125,12 +131,15 @@ const Contact = () => {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4">
-            Get In <span className="gradient-text">Touch</span>
-          </h2>
-          <p className="text-gray-400 text-center mb-16 max-w-2xl mx-auto">
-            Let's discuss Gen AI projects, LLM applications, RAG systems, or AI/ML opportunities
-          </p>
+          <div className="text-center mb-16">
+            <span className="text-cyan-400 font-mono text-sm tracking-wider uppercase">Open for Opportunities</span>
+            <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
+              Get In <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Touch</span>
+            </h2>
+            <p className="text-gray-400 max-w-2xl mx-auto">
+              Let's discuss Data Engineering, ETL/ELT pipelines, dimensional star schemas, or immediate hiring & internship opportunities
+            </p>
+          </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Info */}

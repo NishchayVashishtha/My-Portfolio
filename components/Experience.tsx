@@ -12,35 +12,39 @@ const Experience = () => {
   const timeline = [
     {
       type: "education",
-      title: "B.Tech Computer Science Engineering",
-      organization: "BML Munjal University (BMU)",
-      period: "2023 - 2027 (4th Year)",
-      description: "B.Tech CSE (4th Year) | Specializing in Generative AI, LLMs, RAG Systems & ML Engineering",
+      title: "B.Tech, Computer Science Engineering (4th Year)",
+      organization: "BML Munjal University, Gurgaon",
+      period: "2023 - Present (Immediate Joining)",
+      description: "CGPA: 7.33 (till 6th Semester) | No active backlogs. Hands-on specialization in Data Engineering, ETL/ELT pipelines, star schema data warehousing, and SQL performance tuning. Available for immediate joining for Data Engineering roles & internships.",
       icon: GraduationCap,
+      badge: "Immediate Joining • CGPA: 7.33",
     },
     {
       type: "internship",
-      title: "UI/UX Design Intern",
+      title: "Enterprise Dashboard Intern",
       organization: "Rannlab Technologies Pvt. Ltd.",
       period: "June 2025 - July 2025",
-      description: "Led user research and frontend design system development, collaborating cross-functionally with development teams to improve product usability metrics.",
+      description: "Redesigned operational and analytical reporting dashboards for enterprise management. Collaborated in an Agile sprint team to optimize KPI metrics and business data visualization.",
       icon: Briefcase,
+      badge: "BI Dashboards & KPIs",
     },
     {
       type: "education",
       title: "Class XII (CBSE)",
       organization: "Senior Secondary Education",
       period: "2022",
-      description: "Strong foundation in Mathematics and Computer Science",
+      description: "Scored 74.40% with strong analytical and problem-solving foundation in Mathematics and Computer Science.",
       icon: GraduationCap,
+      badge: "74.40%",
     },
     {
       type: "education",
       title: "Class X (CBSE)",
       organization: "Secondary Education",
       period: "2020",
-      description: "Academic excellence with focus on STEM subjects",
+      description: "Scored 83.33% with academic excellence in Science, Mathematics, and Computer Applications.",
       icon: GraduationCap,
+      badge: "83.33%",
     },
   ];
 
@@ -86,11 +90,18 @@ const Experience = () => {
                       index % 2 === 0 ? "md:pr-12 md:text-right" : "md:pl-12"
                     }`}
                   >
-                    <div className="p-6 rounded-xl bg-gradient-to-br from-gray-900 to-gray-800 border border-gray-700 hover:border-blue-500/50 transition-all">
-                      <span className="text-blue-400 text-sm font-mono">{item.period}</span>
-                      <h3 className="text-2xl font-bold mt-2 mb-1">{item.title}</h3>
-                      <h4 className="text-purple-400 font-semibold mb-3">{item.organization}</h4>
-                      <p className="text-gray-400">{item.description}</p>
+                    <div className="p-6 rounded-xl bg-gradient-to-br from-gray-900 to-gray-800 border border-gray-700 hover:border-cyan-500/50 transition-all">
+                      <div className="flex items-center justify-between gap-2 flex-wrap mb-1">
+                        <span className="text-cyan-400 text-sm font-mono">{item.period}</span>
+                        {item.badge && (
+                          <span className="px-2 py-0.5 rounded-full bg-cyan-950/80 border border-cyan-800/80 text-cyan-300 text-xs font-mono">
+                            {item.badge}
+                          </span>
+                        )}
+                      </div>
+                      <h3 className="text-xl sm:text-2xl font-bold mt-1 mb-1">{item.title}</h3>
+                      <h4 className="text-blue-400 font-semibold mb-3">{item.organization}</h4>
+                      <p className="text-gray-300 text-sm leading-relaxed">{item.description}</p>
                     </div>
                   </div>
                 </motion.div>

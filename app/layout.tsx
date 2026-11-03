@@ -2,13 +2,31 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nishchay Vashishtha | AI/ML Engineer - Gen AI & LLM Specialist",
-  description: "B.Tech CSE (4th Year) specializing in Generative AI, LLMs, RAG Systems, and ML Engineering. Expert in LangChain, FastAPI, TensorFlow with 150+ DSA problems solved.",
-  keywords: ["Nishchay Vashishtha", "AI Engineer", "ML Engineer", "Generative AI", "LLMs", "RAG Systems", "LangChain", "FastAPI", "BMU", "AI Specialist"],
-  authors: [{ name: "Nishchay Vashishtha", email: "nishchayvashishtha0505@gmail.com" }],
+  title: "Nishchay Vashishtha | Data Engineering Specialist - ETL, BigQuery & SQL Optimization",
+  description: "Final-year B.Tech CSE student specializing in Data Engineering, ETL/ELT pipelines, PostgreSQL, MongoDB, BigQuery, Airflow, and SQL optimization. Available for immediate joining.",
+  keywords: [
+    "Nishchay Vashishtha",
+    "Data Engineer",
+    "Data Engineering Intern",
+    "ETL Pipelines",
+    "ELT",
+    "Apache Airflow",
+    "PostgreSQL",
+    "Google BigQuery",
+    "MongoDB",
+    "Star Schema",
+    "Kimball",
+    "SQL Optimization",
+    "Data Quality",
+    "Python",
+    "Docker",
+    "Kamakhya Analytics",
+    "BMU"
+  ],
+  authors: [{ name: "Nishchay Vashishtha", url: "https://nishchayvashishtha.netlify.app" }],
   openGraph: {
-    title: "Nishchay Vashishtha | AI/ML Engineer - Gen AI & LLM Specialist",
-    description: "Building production AI systems with LangChain, RAG, and LLMs",
+    title: "Nishchay Vashishtha | Data Engineering Specialist",
+    description: "Building production ETL/ELT pipelines, star schemas, and high-performance data warehouses with PostgreSQL, BigQuery, MongoDB & Airflow",
     type: "website",
   },
 };

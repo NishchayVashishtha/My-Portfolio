@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
  
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://your-domain.com' // Update with your actual domain
+  const baseUrl = 'https://nishchayvashishtha.netlify.app'
   
   return [
     {
