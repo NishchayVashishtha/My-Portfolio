@@ -3,28 +3,33 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState, FormEvent } from "react";
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react";
-import { SiGithub, SiLeetcode } from "react-icons/si";
-import { Linkedin } from "lucide-react";
-import emailjs from '@emailjs/browser';
+import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Linkedin } from "lucide-react";
+import { SiGithub } from "react-icons/si";
+import emailjs from "@emailjs/browser";
 
 const Contact = () => {
   const ref = useRef(null);
   const formRef = useRef<HTMLFormElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-  
+
   const [formState, setFormState] = useState({
-    name: '',
-    email: '',
-    message: ''
+    name: "",
+    email: "",
+    message: "",
   });
   const [sending, setSending] = useState(false);
-  const [status, setStatus] = useState<{ type: 'success' | 'error' | null; message: string }>({
+  const [status, setStatus] = useState<{ type: "success" | "error" | null; message: string }>({
     type: null,
-    message: ''
+    message: "",
   });
 
   const contactInfo = [
+    {
+      icon: Mail,
+      label: "Primary Email",
+      value: "nishchayvashishtha0505@gmail.com",
+      href: "mailto:nishchayvashishtha0505@gmail.com",
+    },
     {
       icon: Mail,
       label: "University Email",
@@ -32,21 +37,15 @@ const Contact = () => {
       href: "mailto:nishchay.vashishtha.23cse@bmu.edu.in",
     },
     {
-      icon: Mail,
-      label: "Personal Email",
-      value: "nishchayvashishtha0505@gmail.com",
-      href: "mailto:nishchayvashishtha0505@gmail.com",
-    },
-    {
       icon: Phone,
-      label: "Phone",
+      label: "Phone / WhatsApp",
       value: "+91 9084683907",
       href: "tel:+919084683907",
     },
     {
       icon: MapPin,
       label: "Location / Availability",
-      value: "On-site anywhere in India or Remote (Immediate Joining)",
+      value: "Gurugram / Delhi NCR (Hybrid, On-site, or Remote — Immediate Joining)",
       href: "#",
     },
   ];
@@ -64,59 +63,49 @@ const Contact = () => {
       href: "https://www.linkedin.com/in/nishchayvashishtha/",
       color: "#0A66C2",
     },
-    {
-      icon: SiLeetcode,
-      label: "LeetCode",
-      href: "https://leetcode.com/u/NishchayVashishtha/",
-      color: "#FFA116",
-    },
   ];
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    
+
     if (!formState.name || !formState.email || !formState.message) {
-      setStatus({ type: 'error', message: 'Please fill in all fields' });
+      setStatus({ type: "error", message: "Please fill in all fields" });
       return;
     }
 
     setSending(true);
-    setStatus({ type: null, message: '' });
+    setStatus({ type: null, message: "" });
 
     try {
-      // EmailJS configuration
-      const serviceID = 'service_xa1jacr';
-      const templateID = 'template_6gxtgy3';
-      const publicKey = 'MJX4YQ83mfFpYb1ox';
+      const serviceID = "service_xa1jacr";
+      const templateID = "template_6gxtgy3";
+      const publicKey = "MJX4YQ83mfFpYb1ox";
 
       const templateParams = {
         from_name: formState.name,
         from_email: formState.email,
         message: formState.message,
-        to_name: 'Nishchay Vashishtha',
+        to_name: "Nishchay Vashishtha",
       };
 
-      // FIX 1: Pass publicKey inside an options object
       await emailjs.send(serviceID, templateID, templateParams, {
         publicKey: publicKey,
       });
 
-      setStatus({ 
-        type: 'success', 
-        message: 'Message sent successfully! I\'ll get back to you soon.' 
+      setStatus({
+        type: "success",
+        message: "Message sent successfully! I'll get back to you soon.",
       });
-      setFormState({ name: '', email: '', message: '' });
-      
-      setTimeout(() => {
-        setStatus({ type: null, message: '' });
-      }, 5000);
+      setFormState({ name: "", email: "", message: "" });
 
+      setTimeout(() => {
+        setStatus({ type: null, message: "" });
+      }, 5000);
     } catch (error: any) {
-      // FIX 2: Log error.text to see the actual EmailJS server response
-      console.error('EmailJS Error:', error.text || error.message || error);
-      setStatus({ 
-        type: 'error', 
-        message: 'Failed to send message. Please try emailing directly.' 
+      console.error("EmailJS Error:", error.text || error.message || error);
+      setStatus({
+        type: "error",
+        message: "Failed to send message. Please try emailing directly.",
       });
     } finally {
       setSending(false);
@@ -137,7 +126,7 @@ const Contact = () => {
               Get In <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Touch</span>
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
-              Let's discuss Data Engineering, ETL/ELT pipelines, dimensional star schemas, or immediate hiring & internship opportunities
+              Let&apos;s discuss Agentic AI systems, multi-agent orchestration, RAG &amp; LLM evaluation, or immediate AI Engineering internship &amp; full-time opportunities
             </p>
           </div>
 
@@ -187,8 +176,8 @@ const Contact = () => {
                     whileHover={{ y: -5, scale: 1.1 }}
                     aria-label={social.label}
                   >
-                    <social.icon 
-                      className="w-6 h-6 group-hover:scale-110 transition-transform" 
+                    <social.icon
+                      className="w-6 h-6 group-hover:scale-110 transition-transform"
                       style={{ color: social.color }}
                     />
                   </motion.a>
@@ -255,12 +244,12 @@ const Contact = () => {
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
                     className={`p-4 rounded-lg flex items-center gap-2 ${
-                      status.type === 'success' 
-                        ? 'bg-green-500/10 border border-green-500/30 text-green-400' 
-                        : 'bg-red-500/10 border border-red-500/30 text-red-400'
+                      status.type === "success"
+                        ? "bg-green-500/10 border border-green-500/30 text-green-400"
+                        : "bg-red-500/10 border border-red-500/30 text-red-400"
                     }`}
                   >
-                    {status.type === 'success' ? <CheckCircle size={20} /> : <AlertCircle size={20} />}
+                    {status.type === "success" ? <CheckCircle size={20} /> : <AlertCircle size={20} />}
                     <span className="text-sm">{status.message}</span>
                   </motion.div>
                 )}
@@ -269,9 +258,9 @@ const Contact = () => {
                   type="submit"
                   disabled={sending}
                   className={`w-full px-6 py-3 rounded-lg font-medium transition-all flex items-center justify-center gap-2 ${
-                    sending 
-                      ? 'bg-gray-700 cursor-not-allowed' 
-                      : 'bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500'
+                    sending
+                      ? "bg-gray-700 cursor-not-allowed"
+                      : "bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500"
                   }`}
                   whileHover={!sending ? { scale: 1.02 } : {}}
                   whileTap={!sending ? { scale: 0.98 } : {}}

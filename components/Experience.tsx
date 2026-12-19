@@ -12,28 +12,31 @@ const Experience = () => {
   const timeline = [
     {
       type: "education",
-      title: "B.Tech, Computer Science Engineering (4th Year)",
-      organization: "BML Munjal University, Gurgaon",
-      period: "2023 - Present (Immediate Joining)",
-      description: "CGPA: 7.33 (till 6th Semester) | No active backlogs. Hands-on specialization in Data Engineering, ETL/ELT pipelines, star schema data warehousing, and SQL performance tuning. Available for immediate joining for Data Engineering roles & internships.",
+      title: "B.Tech, Computer Science and Engineering (4th Year)",
+      organization: "BML Munjal University, Gurugram",
+      period: "2023 – 2027",
+      description:
+        "CGPA: 7.33 (till 6th Semester). Specializing in AI Agentic Systems, Multi-Agent Orchestration, Hybrid RAG, LLM Evaluation, and Observable AI Backends. Available for immediate joining for 6-month PS-III internships and full-time AI Engineering roles.",
       icon: GraduationCap,
       badge: "Immediate Joining • CGPA: 7.33",
     },
     {
       type: "internship",
-      title: "Enterprise Dashboard Intern",
-      organization: "Rannlab Technologies Pvt. Ltd.",
-      period: "June 2025 - July 2025",
-      description: "Redesigned operational and analytical reporting dashboards for enterprise management. Collaborated in an Agile sprint team to optimize KPI metrics and business data visualization.",
+      title: "UI/UX Design Intern",
+      organization: "Rannlab Technologies Pvt. Ltd., Noida",
+      period: "June 2025 – July 2025",
+      description:
+        "Mapped end-to-end operational workflows and business logic into streamlined, compliant administrative interfaces. Designed executive KPI dashboards and performance reporting screens, and conducted root-cause analysis on user funnel drop-offs and behavioral metrics to resolve workflow bottlenecks.",
       icon: Briefcase,
-      badge: "BI Dashboards & KPIs",
+      badge: "Workflow & Product Systems",
     },
     {
       type: "education",
       title: "Class XII (CBSE)",
       organization: "Senior Secondary Education",
       period: "2022",
-      description: "Scored 74.40% with strong analytical and problem-solving foundation in Mathematics and Computer Science.",
+      description:
+        "Scored 74.40% with strong analytical and problem-solving foundations in Mathematics and Computer Science.",
       icon: GraduationCap,
       badge: "74.40%",
     },
@@ -42,7 +45,8 @@ const Experience = () => {
       title: "Class X (CBSE)",
       organization: "Secondary Education",
       period: "2020",
-      description: "Scored 83.33% with academic excellence in Science, Mathematics, and Computer Applications.",
+      description:
+        "Scored 83.33% with academic excellence in Science, Mathematics, and Computer Applications.",
       icon: GraduationCap,
       badge: "83.33%",
     },
@@ -60,7 +64,7 @@ const Experience = () => {
             Experience & <span className="gradient-text">Education</span>
           </h2>
           <p className="text-gray-400 text-center mb-16 max-w-2xl mx-auto">
-            My journey through education and professional experiences
+            Academic foundation and hands-on product & engineering experience
           </p>
 
           <div className="relative">

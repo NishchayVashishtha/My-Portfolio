@@ -1,22 +1,20 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Database, ArrowDown, Workflow, Layers, CheckCircle2, FileText } from "lucide-react";
-import { SiLeetcode } from "react-icons/si";
+import { Github, Linkedin, Mail, Bot, ArrowDown, Workflow, FileText } from "lucide-react";
 
 const Hero = () => {
   const socialLinks = [
     { icon: Github, href: "https://github.com/NishchayVashishtha", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/nishchayvashishtha/", label: "LinkedIn" },
-    { icon: SiLeetcode, href: "https://leetcode.com/u/NishchayVashishtha/", label: "LeetCode" },
-    { icon: Mail, href: "mailto:nishchay.vashishtha.23cse@bmu.edu.in", label: "Email" },
+    { icon: Mail, href: "mailto:nishchayvashishtha0505@gmail.com", label: "Email" },
   ];
 
   const quickStats = [
-    { value: "86,000+", label: "Survey Records Cleaned", sub: "MongoDB → PostgreSQL" },
-    { value: "254x", label: "Query Speedup", sub: "B-Tree & EXPLAIN Tuning" },
-    { value: "17,464", label: "Election Facts Modeled", sub: "Airflow + Star Schema" },
-    { value: "Immediate", label: "Available to Join", sub: "Full-Time / Internship" },
+    { value: "92.9%", label: "Offline Eval Pass Rate", sub: "100% PII & Injection Block" },
+    { value: "15×", label: "ECSO Regression Caught", sub: "CostGuard Vertex AI CI Gate" },
+    { value: "33+", label: "MCP Tool Handlers", sub: "OpsRelay & CostGuard Servers" },
+    { value: "Immediate", label: "Available to Join", sub: "Full-Time / 6-Mo Internship" },
   ];
 
   return (
@@ -26,8 +24,8 @@ const Hero = () => {
         <div className="absolute w-[32rem] h-[32rem] bg-cyan-500/10 rounded-full blur-3xl -top-32 -left-32 animate-float"></div>
         <div className="absolute w-[30rem] h-[30rem] bg-blue-600/10 rounded-full blur-3xl -bottom-32 -right-32 animate-float" style={{ animationDelay: "1.5s" }}></div>
         <div className="absolute w-[24rem] h-[24rem] bg-indigo-500/10 rounded-full blur-3xl top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 animate-float" style={{ animationDelay: "3s" }}></div>
-        
-        {/* Subtle Matrix/Pipeline Grid Overlay */}
+
+        {/* Subtle Grid Overlay */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f293710_1px,transparent_1px),linear-gradient(to_bottom,#1f293710_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]"></div>
       </div>
 
@@ -41,7 +39,7 @@ const Hero = () => {
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-mono mb-6"
           >
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Available for Immediate Joining • Data Engineering Roles</span>
+            <span>Available for Immediate Joining • Agentic AI & LLM Engineering Roles</span>
           </motion.div>
 
           {/* Name */}
@@ -64,12 +62,12 @@ const Hero = () => {
             className="text-xl sm:text-2xl md:text-3xl text-gray-300 font-semibold mb-6 flex items-center justify-center gap-3 flex-wrap"
           >
             <span className="flex items-center gap-2 text-cyan-400">
-              <Database className="w-6 h-6 sm:w-8 sm:h-8" />
-              Data Engineering Specialist
+              <Bot className="w-6 h-6 sm:w-8 sm:h-8" />
+              AI Agentic Systems Engineer
             </span>
             <span className="text-gray-600 hidden sm:inline">•</span>
             <span className="text-gray-400 text-lg sm:text-xl font-normal">
-              ETL / ELT Pipelines & Cloud Warehouses
+              Multi-Agent Orchestration & RAG / LLM Evaluation
             </span>
           </motion.div>
 
@@ -80,11 +78,12 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-gray-300 text-base sm:text-lg max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            Final-year B.Tech CSE student (BML Munjal University) with hands-on experience designing and operating resilient 
-            <span className="text-cyan-400 font-semibold"> ETL/ELT pipelines</span> across 
-            <span className="text-blue-400 font-semibold"> PostgreSQL, MongoDB, and Google BigQuery</span>, orchestrated with 
-            <span className="text-purple-400 font-semibold"> Apache Airflow and Docker</span>. Specializing in Kimball star schema modeling, 
-            automated data quality validation, and SQL query tuning (achieving up to <span className="text-emerald-400 font-semibold">254x speedup</span>).
+            Final-year B.Tech CSE student (BML Munjal University) architecting production-grade{" "}
+            <span className="text-cyan-400 font-semibold">multi-agent systems</span> with{" "}
+            <span className="text-blue-400 font-semibold">Google ADK, LangGraph, CrewAI, A2A & MCP</span>,{" "}
+            <span className="text-purple-400 font-semibold">Hybrid RAG (ChromaDB + BM25 RRF) & guardrails</span>, and
+            observable AI backends powered by{" "}
+            <span className="text-emerald-400 font-semibold">FastAPI, PostgreSQL, OpenTelemetry, Langfuse & CI PR gates</span>.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -101,7 +100,7 @@ const Hero = () => {
               whileTap={{ scale: 0.96 }}
             >
               <Workflow size={19} />
-              <span>Explore Data Pipelines</span>
+              <span>Explore Agentic AI Systems</span>
             </motion.a>
             <motion.a
               href="/resume.pdf"
@@ -132,8 +131,8 @@ const Hero = () => {
             className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto mb-10 text-left"
           >
             {quickStats.map((stat, i) => (
-              <div 
-                key={i} 
+              <div
+                key={i}
                 className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-br from-gray-900/90 to-gray-800/80 border border-gray-800 hover:border-cyan-500/40 transition-all shadow-sm"
               >
                 <div className="text-2xl sm:text-3xl font-extrabold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
@@ -152,7 +151,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="flex gap-5 justify-center mb-10"
           >
-            {socialLinks.map((social, index) => (
+            {socialLinks.map((social) => (
               <motion.a
                 key={social.label}
                 href={social.href}

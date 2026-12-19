@@ -14,13 +14,15 @@ const Footer = () => {
           className="text-center"
         >
           <p className="text-gray-400 flex items-center justify-center gap-2">
-            Designed & Built with
+            Designed &amp; Built with
             <Heart className="w-4 h-4 text-cyan-400 fill-cyan-400 animate-pulse" />
             by
-            <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent font-semibold">Nishchay Vashishtha</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent font-semibold">
+              Nishchay Vashishtha
+            </span>
           </p>
           <p className="text-gray-500 text-xs font-mono mt-1">
-            Data Engineering • ETL/ELT Pipelines • Kimball Star Schemas • SQL Optimization
+            AI Agentic Systems • Multi-Agent Orchestration • Hybrid RAG &amp; LLM Evaluation • Observable AI Backends
           </p>
           <p className="text-gray-600 text-xs mt-2">
             © {new Date().getFullYear()} Nishchay Vashishtha. All rights reserved.

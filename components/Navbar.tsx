@@ -38,7 +38,7 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Logo with DE tag */}
+          {/* Logo with Agentic AI tag */}
           <motion.a
             href="#home"
             className="flex items-center gap-2 group"
@@ -48,7 +48,7 @@ const Navbar = () => {
               NV
             </span>
             <span className="hidden sm:inline-block text-xs font-mono px-2 py-0.5 rounded-full bg-cyan-950/60 border border-cyan-800/60 text-cyan-300">
-              Data Engineer
+              Agentic AI
             </span>
             <span className="hidden lg:inline-flex items-center gap-1.5 text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-950/70 border border-emerald-500/40 text-emerald-300">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>

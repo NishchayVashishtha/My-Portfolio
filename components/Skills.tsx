@@ -3,14 +3,38 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { 
-  SiPython, SiPandas, SiNumpy, SiPostgresql, SiMongodb,
-  SiGooglebigquery, SiApacheairflow, SiDocker, SiLinux,
-  SiGit, SiGithubactions, SiGnubash, SiMetabase
+import {
+  SiPython,
+  SiFastapi,
+  SiPostgresql,
+  SiSqlite,
+  SiStreamlit,
+  SiGit,
+  SiDocker,
+  SiKubernetes,
+  SiGithubactions,
+  SiPrometheus,
+  SiOpentelemetry,
+  SiPytest,
+  SiSqlalchemy,
+  SiPydantic,
 } from "react-icons/si";
-import { 
-  Database, Layers, Workflow, CheckCircle2, ShieldCheck, 
-  BarChart3, LineChart, Zap, Code2, Table, Clock, Cpu 
+import {
+  Bot,
+  Cpu,
+  Database,
+  Layers,
+  Workflow,
+  CheckCircle2,
+  ShieldCheck,
+  Search,
+  Server,
+  Activity,
+  Lock,
+  Sparkles,
+  GitBranch,
+  Terminal,
+  Network,
 } from "lucide-react";
 
 const Skills = () => {
@@ -19,75 +43,76 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: "Data Engineering & Pipelines",
-      icon: Workflow,
+      title: "Agentic AI & Orchestration",
+      icon: Bot,
       skills: [
-        { name: "Apache Airflow", icon: SiApacheairflow, color: "#017CEE" },
-        { name: "ETL / ELT Pipelines", icon: Workflow, color: "#06B6D4" },
-        { name: "Star Schema (Kimball)", icon: Layers, color: "#3B82F6" },
-        { name: "Data Quality Checks", icon: CheckCircle2, color: "#10B981" },
-        { name: "Row Reconciliation", icon: ShieldCheck, color: "#8B5CF6" },
-        { name: "Pandas", icon: SiPandas, color: "#150458" },
-        { name: "NumPy", icon: SiNumpy, color: "#4DABCF" },
-        { name: "Data Cleaning", icon: Database, color: "#EC4899" },
+        { name: "Google ADK", icon: Bot, color: "#4285F4" },
+        { name: "LangGraph", icon: Workflow, color: "#06B6D4" },
+        { name: "CrewAI", icon: Network, color: "#F97316" },
+        { name: "A2A Protocol", icon: GitBranch, color: "#8B5CF6" },
+        { name: "Semantic Kernel", icon: Cpu, color: "#3B82F6" },
+        { name: "MCP (Model Context)", icon: Layers, color: "#10B981" },
+        { name: "HITL & Rollback", icon: CheckCircle2, color: "#EC4899" },
       ],
     },
     {
-      title: "Databases & Cloud Warehousing",
-      icon: Database,
+      title: "LLMs, RAG & Guardrails",
+      icon: ShieldCheck,
       skills: [
-        { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
-        { name: "Google BigQuery", icon: SiGooglebigquery, color: "#4285F4" },
-        { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
-        { name: "Window Functions", icon: Table, color: "#06B6D4" },
-        { name: "CTEs & Subqueries", icon: Code2, color: "#F59E0B" },
-        { name: "B-Tree Indexing", icon: Zap, color: "#EAB308" },
-        { name: "Partition & Cluster", icon: Layers, color: "#3B82F6" },
-        { name: "EXPLAIN Tuning", icon: Cpu, color: "#10B981" },
+        { name: "Gemini API", icon: Sparkles, color: "#4285F4" },
+        { name: "LiteLLM", icon: Cpu, color: "#06B6D4" },
+        { name: "Hybrid RAG (RRF)", icon: Search, color: "#3B82F6" },
+        { name: "ChromaDB & BM25", icon: Database, color: "#A855F7" },
+        { name: "Pydantic v2", icon: SiPydantic, color: "#E92063" },
+        { name: "PII Redaction", icon: Lock, color: "#10B981" },
+        { name: "Injection Defense", icon: ShieldCheck, color: "#F59E0B" },
       ],
     },
     {
-      title: "Languages & Querying",
-      icon: Code2,
+      title: "Backend, APIs & Data",
+      icon: Server,
       skills: [
         { name: "Python", icon: SiPython, color: "#3776AB" },
-        { name: "SQL (Postgres & BQ)", icon: Database, color: "#00BCF2" },
-        { name: "Shell / Bash", icon: SiGnubash, color: "#4EAA25" },
-        { name: "RapidFuzz Matching", icon: Zap, color: "#F97316" },
-        { name: "JSON & Parquet", icon: Layers, color: "#F59E0B" },
-        { name: "Data Validation", icon: CheckCircle2, color: "#10B981" },
+        { name: "FastAPI", icon: SiFastapi, color: "#009688" },
+        { name: "REST APIs", icon: Server, color: "#06B6D4" },
+        { name: "SQLAlchemy", icon: SiSqlalchemy, color: "#D71F00" },
+        { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+        { name: "SQLite", icon: SiSqlite, color: "#003B57" },
+        { name: "Alembic", icon: Database, color: "#8B5CF6" },
+        { name: "Streamlit", icon: SiStreamlit, color: "#FF4B4B" },
+        { name: "Git", icon: SiGit, color: "#F05032" },
       ],
     },
     {
-      title: "DevOps, CI/CD & BI Analytics",
-      icon: BarChart3,
+      title: "Observability, Testing & DevOps",
+      icon: Activity,
       skills: [
-        { name: "Docker & Compose", icon: SiDocker, color: "#2496ED" },
-        { name: "Linux", icon: SiLinux, color: "#FCC624" },
-        { name: "Git & GitHub", icon: SiGit, color: "#F05032" },
-        { name: "GitHub Actions (CI)", icon: SiGithubactions, color: "#2088FF" },
-        { name: "Pytest (Unit Tests)", icon: CheckCircle2, color: "#0A9EDC" },
-        { name: "Cron Scheduling", icon: Clock, color: "#A855F7" },
-        { name: "Metabase BI", icon: SiMetabase, color: "#509EE3" },
-        { name: "Power BI (DAX)", icon: BarChart3, color: "#F2C811" },
-        { name: "Tableau", icon: LineChart, color: "#E97627" },
+        { name: "OpenTelemetry", icon: SiOpentelemetry, color: "#F5A800" },
+        { name: "Jaeger", icon: Activity, color: "#60D0E4" },
+        { name: "Prometheus", icon: SiPrometheus, color: "#E6522C" },
+        { name: "Langfuse", icon: Search, color: "#06B6D4" },
+        { name: "OpenSearch", icon: Database, color: "#005EB8" },
+        { name: "Docker", icon: SiDocker, color: "#2496ED" },
+        { name: "Kubernetes", icon: SiKubernetes, color: "#326CE5" },
+        { name: "GitHub Actions CI", icon: SiGithubactions, color: "#2088FF" },
+        { name: "pytest", icon: SiPytest, color: "#0A9EDC" },
       ],
     },
   ];
 
   const concepts = [
-    "Idempotent Upserts (Zero Duplicate Re-runs)",
-    "Kimball Star Schema (Raw → Staging → Warehouse → Marts)",
-    "Automated Data Quality Assertions",
-    "Row Reconciliation (Raw = Clean + Rejected + Duplicates)",
-    "Fuzzy Entity Matching (RapidFuzz)",
-    "BigQuery Partitioning & Clustering",
-    "B-Tree Indexing & 254x Query Acceleration",
-    "Airflow DAGs in Docker Compose",
-    "Audit & Quarantine Rejection Tables",
-    "Window Functions (ROW_NUMBER, DENSE_RANK, QUALIFY)",
-    "Materialized Views & Incremental MERGE",
-    "Pytest Suites with GitHub Actions CI",
+    "Stateful LangGraph Multi-Agent Workflows",
+    "Parallel ReAct Specialists (Google ADK)",
+    "Cross-Framework A2A Review Boards (CrewAI)",
+    "RBAC-Scoped MCP Tool Servers",
+    "Hybrid RAG (ChromaDB Cosine + BM25 via RRF)",
+    "Deterministic Citation Verification",
+    "Regex / Luhn PII Redaction & Injection Defense",
+    "Offline Evaluation Harnesses (92.9% Pass Rate)",
+    "Exact Decimal ECSO Economic Regression Gates",
+    "Postgres-Backed Lease Job Queues",
+    "HITL Approval with Baseline Verification & Auto-Rollback",
+    "Multi-Process OpenTelemetry, Jaeger & Langfuse Tracing",
   ];
 
   return (
@@ -101,10 +126,10 @@ const Skills = () => {
           <div className="text-center mb-16">
             <span className="text-cyan-400 font-mono text-sm tracking-wider uppercase">Technical Arsenal</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              Data Engineering <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Stack</span>
+              Agentic AI <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Stack</span>
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
-              Core competencies across pipeline orchestration, dimensional modeling, cloud warehousing, and SQL performance
+              Core engineering stack across multi-agent orchestration, Hybrid RAG, guardrails, backend APIs, and LLM observability
             </p>
           </div>
 
@@ -124,7 +149,7 @@ const Skills = () => {
                   </div>
                   <h3 className="text-lg font-bold text-white">{category.title}</h3>
                 </div>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                   {category.skills.map((skill, skillIndex) => (
                     <motion.div
                       key={skill.name}
@@ -134,8 +159,8 @@ const Skills = () => {
                       className="flex flex-col items-center justify-center gap-2 p-3 rounded-xl bg-black/60 border border-gray-800/80 hover:border-cyan-500/50 hover:bg-cyan-950/20 transition-all group cursor-default"
                       whileHover={{ y: -3 }}
                     >
-                      <skill.icon 
-                        className="w-7 h-7 group-hover:scale-110 transition-transform" 
+                      <skill.icon
+                        className="w-7 h-7 group-hover:scale-110 transition-transform"
                         style={{ color: skill.color }}
                       />
                       <span className="text-[11px] font-medium text-gray-300 text-center leading-tight">
@@ -148,7 +173,7 @@ const Skills = () => {
             ))}
           </div>
 
-          {/* Data Engineering Concepts */}
+          {/* Agentic AI Architectural Patterns */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -157,7 +182,7 @@ const Skills = () => {
           >
             <h3 className="text-xl sm:text-2xl font-bold mb-6">
               <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">
-                Data Engineering Methodologies & Architectural Patterns
+                Agentic Architecture & Production Reliability Patterns
               </span>
             </h3>
             <div className="flex flex-wrap gap-2.5 justify-center max-w-5xl mx-auto">
