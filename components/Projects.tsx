@@ -60,6 +60,7 @@ const Projects = () => {
       ],
       github: "https://github.com/NishchayVashishtha/SRE-triad-agent",
       readme: "https://github.com/NishchayVashishtha/SRE-triad-agent#readme",
+      liveDemo: "https://sre-triad-agent.onrender.com",
       icon: Bot,
       gradient: "from-blue-600 via-cyan-600 to-teal-500",
     },
@@ -93,16 +94,17 @@ const Projects = () => {
       highlights: [
         "Built a 7-node stateful LangGraph copilot automating HR onboarding, IT license governance, and procurement with SQLite checkpointing, conditional routing, and parallel specialist fan-out.",
         "Implemented Hybrid RAG (ChromaDB cosine + BM25 via RRF) over 26 policy chunks with deterministic citation verification, RBAC-scoped MCP tools (23 handlers), optional Semantic Kernel adapter, and one-click action rollback.",
-        "Engineered regex/Luhn PII redaction, prompt-injection scanning, and a 28-case offline eval harness achieving 92.9% pass rate, 100% PII redaction, 100% injection blocking, and 100% citation verification.",
+        "Engineered regex/Luhn PII redaction, prompt-injection scanning, and a 28-case offline eval harness achieving 100% pass rate (28/28), 100% PII redaction, 100% injection blocking, and 100% citation verification.",
       ],
       metrics: [
-        { label: "Offline Eval", value: "92.9% Pass", sub: "28-Case Eval Harness" },
+        { label: "Offline Eval", value: "100% Pass", sub: "28/28 Eval Harness" },
         { label: "Guardrails", value: "100% Blocked", sub: "PII · Injection · Citations" },
         { label: "MCP Tools", value: "23 Handlers", sub: "RBAC-Scoped + Rollback" },
         { label: "State Graph", value: "7 LangGraph Nodes", sub: "SQLite Checkpointing" },
       ],
       github: "https://github.com/NishchayVashishtha/opsrelay",
       readme: "https://github.com/NishchayVashishtha/opsrelay#readme",
+      liveDemo: "https://opsrelay-demo.onrender.com",
       icon: Workflow,
       gradient: "from-cyan-600 via-teal-600 to-emerald-600",
     },
@@ -146,6 +148,7 @@ const Projects = () => {
       ],
       github: "https://github.com/NishchayVashishtha/CostGuard",
       readme: "https://github.com/NishchayVashishtha/CostGuard#readme",
+      liveDemo: "https://costguard-demo.onrender.com",
       icon: ShieldCheck,
       gradient: "from-indigo-600 via-blue-600 to-cyan-500",
     },
@@ -187,7 +190,19 @@ const Projects = () => {
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <motion.a
+                        href={project.liveDemo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white text-xs font-semibold shadow-md shadow-emerald-500/20 transition-all"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <span className="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                        <span>Live Demo</span>
+                        <ExternalLink size={14} />
+                      </motion.a>
                       <motion.a
                         href={project.github}
                         target="_blank"
@@ -203,12 +218,12 @@ const Projects = () => {
                         href={project.readme}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-xs font-semibold shadow-md shadow-cyan-500/20 transition-all"
+                        className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-black/60 hover:bg-gray-800 border border-gray-700 hover:border-blue-400 text-gray-300 hover:text-white text-xs font-medium transition-all"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                       >
-                        <ExternalLink size={16} />
-                        <span>Architecture Docs</span>
+                        <ExternalLink size={14} />
+                        <span>Docs</span>
                       </motion.a>
                     </div>
                   </div>

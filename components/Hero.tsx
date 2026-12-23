@@ -11,7 +11,7 @@ const Hero = () => {
   ];
 
   const quickStats = [
-    { value: "92.9%", label: "Offline Eval Pass Rate", sub: "100% PII & Injection Block" },
+    { value: "100%", label: "Offline Eval Pass Rate", sub: "28/28 Cases • PII & Injection" },
     { value: "15×", label: "ECSO Regression Caught", sub: "CostGuard Vertex AI CI Gate" },
     { value: "33+", label: "MCP Tool Handlers", sub: "OpsRelay & CostGuard Servers" },
     { value: "Immediate", label: "Available to Join", sub: "Full-Time / 6-Mo Internship" },
