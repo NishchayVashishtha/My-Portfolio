@@ -60,7 +60,7 @@ const Projects = () => {
       ],
       github: "https://github.com/NishchayVashishtha/SRE-triad-agent",
       readme: "https://github.com/NishchayVashishtha/SRE-triad-agent#readme",
-      liveDemo: "https://sre-triad-agent.onrender.com",
+      liveDemo: "https://sre-triage.35-200-255-32.sslip.io",
       icon: Bot,
       gradient: "from-blue-600 via-cyan-600 to-teal-500",
     },
